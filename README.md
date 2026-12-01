@@ -33,7 +33,8 @@ by Jonas Schmedtmann. The design and assets come from the course; the code was w
 
 ## Screenshot
 
-![Omnifood screenshot](screenshot.png)
+<img width="1278" height="840" alt="Screenshot — 2026-12-01 в 23 01 00" src="https://github.com/user-attachments/assets/c3527945-58b7-4add-a67b-fcebf43ffe3a" />
+
 
 ## Author
 
